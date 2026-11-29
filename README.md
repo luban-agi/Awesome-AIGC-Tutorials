@@ -110,6 +110,11 @@ We warmly welcome contributions from everyone, whether you've found a typo, a bu
   ![](https://img.shields.io/badge/Video-blue)
   - This course, in partnership with AWS, offers deep insights into generative AI and Large Language Models (LLMs). Participants will learn the mechanics, optimization, and real-world applications of LLMs from AWS AI experts. Suitable for professionals in AI and machine learning, with a Coursera certificate upon completion. Basic Python and machine learning knowledge recommended.
 
+
+- [Whiteboard AI Tutor — structured drawing protocol and replay benchmark](https://github.com/molly554/whiteboard-ai-tutor)
+  ![](https://img.shields.io/badge/Level-Medium-yellow)
+  ![](https://img.shields.io/badge/Code-Reference-blue)
+  - Inspect an MIT-licensed reference implementation that turns LLM-generated drawing instructions into animated lessons, with a maintainer-published comparison benchmark. Recorded examples replay freely; generating new lessons needs API keys.
 ### 🔬 Theory of LLMs
 - [CS324 - Advances in Foundation Models - Stanford University](https://stanford-cs324.github.io/winter2023/)
   ![](https://img.shields.io/badge/Level-Easy-green)

@@ -67,6 +67,7 @@ We warmly welcome contributions from everyone, whether you've found a typo, a bu
   ![](https://img.shields.io/badge/Notebook-orange)
   - Led by experts from OpenAI and DeepLearning.AI, this course teaches automating workflows using language models, creating prompt chains, integrating Python, and designing chatbots, all through hands-on Jupyter notebook exercises with just basic Python knowledge required.
 - [LangChain for LLM Application Development - DeepLearning.AI](https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/)
+- [huggingface-models-hub-mcp](https://www.mcpstamp.com/free-servers/huggingface-models-hub-mcp/) - Open-source MCP server for searching Hugging Face models, datasets, and model card metadata.
   ![](https://img.shields.io/badge/Level-Easy-green)
   ![](https://img.shields.io/badge/Video-blue)
   ![](https://img.shields.io/badge/Notebook-orange)

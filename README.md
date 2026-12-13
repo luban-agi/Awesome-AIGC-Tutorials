@@ -162,6 +162,7 @@ We warmly welcome contributions from everyone, whether you've found a typo, a bu
   - This course offers an in-depth exploration of Stable Diffusion algorithms, covering advanced deep learning techniques and hands-on projects using PyTorch, empowering students with expertise in cutting-edge diffusion models. 
 
 ## 🔊 AI Audio
+- [Fine Voice](https://finevoice.ai/) - AI voice studio for natural text-to-speech, voice cloning, and multilingual audio creation.
 - [Hugging Face Audio Course](https://huggingface.co/learn/audio-course/chapter0/introduction)
   ![](https://img.shields.io/badge/Level-Medium-yellow) 
   - The Hugging Face Audio course teaches how to use transformers for various audio tasks, from speech recognition to generating speech from text, combining theory with hands-on exercises for learners familiar with deep learning.
